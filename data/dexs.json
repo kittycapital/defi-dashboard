@@ -1,8 +1,27 @@
 {
-  "lastUpdated": "2026-11-28T03:41:29Z",
-  "lastUpdatedKST": "2026-11-28 12:41 KST",
-  "totalDexs": 989,
+  "lastUpdated": "2026-11-29T02:45:57Z",
+  "lastUpdatedKST": "2026-11-29 11:45 KST",
+  "totalDexs": 972,
   "dexs": [
+    {
+      "name": "Kalshi",
+      "displayName": "Kalshi",
+      "logo": "https://icons.llamao.fi/icons/protocols/kalshi",
+      "category": "Prediction Market",
+      "chains": [
+        "Off Chain"
+      ],
+      "total24h": 714797970,
+      "total7d": 4929607974,
+      "total30d": 19823729957,
+      "totalAllTime": 117897494518,
+      "change1d": -5.66,
+      "change7d": 18.5,
+      "change1m": 25.38,
+      "slug": "kalshi",
+      "methodology": {},
+      "marketShare": 19.7
+    },
     {
       "name": "Aero Slipstream",
       "displayName": "Aero Slipstream",
@@ -18,13 +37,13 @@
         "Base",
         "Elysium"
       ],
-      "total24h": 794571032,
-      "total7d": 5851742231,
-      "total30d": 22677259498,
-      "totalAllTime": 25474921188,
-      "change1d": 1.17,
-      "change7d": -10.96,
-      "change1m": 39.93,
+      "total24h": 615254363,
+      "total7d": 5577545970,
+      "total30d": 22550796286,
+      "totalAllTime": 26090175551,
+      "change1d": -22.57,
+      "change7d": -30.83,
+      "change1m": -17.05,
       "slug": "aero-slipstream",
       "methodology": {
         "UserFees": "Swap fees paid by users",
@@ -35,26 +54,90 @@
         "SupplySideRevenue": "Swap fees kept by fee-earning liquidity providers, and all fees of the original Aero Lite pools on Arc, which have no gauges.",
         "Volume": "Swap volume on Aero Slipstream (concentrated liquidity) pools, counting one side of each swap."
       },
-      "marketShare": 19.7
+      "marketShare": 16.9
     },
     {
-      "name": "Kalshi",
-      "displayName": "Kalshi",
-      "logo": "https://icons.llamao.fi/icons/protocols/kalshi",
-      "category": "Prediction Market",
+      "name": "Uniswap V4",
+      "displayName": "Uniswap V4",
+      "logo": "https://icons.llamao.fi/icons/protocols/uniswap-v4",
+      "category": "Dexs",
       "chains": [
-        "Off Chain"
+        "Ethereum",
+        "OP Mainnet",
+        "Base",
+        "Arbitrum",
+        "Polygon",
+        "Blast",
+        "Zora",
+        "World Chain",
+        "Ink",
+        "Soneium",
+        "Avalanche",
+        "BSC",
+        "Unichain",
+        "Monad",
+        "X Layer",
+        "MegaETH",
+        "Robinhood Chain",
+        "Tempo",
+        "Celo",
+        "Arc",
+        "Elysium"
       ],
-      "total24h": 716497155,
-      "total7d": 4060316862,
-      "total30d": 18921362348,
-      "totalAllTime": 116425014489,
+      "total24h": 613218323,
+      "total7d": 4710566751,
+      "total30d": 26315239050,
+      "totalAllTime": 515615982691,
+      "change1d": -4.93,
+      "change7d": -20.12,
+      "change1m": -69.5,
+      "slug": "uniswap-v4",
+      "methodology": {
+        "UserFees": "Swap fees paid by users, excluding wash trading and swaps settled with no tokens changing hands.",
+        "Fees": "Swap fees paid by users, excluding wash trading and swaps settled with no tokens changing hands.",
+        "Revenue": "Uniswap v4's share of the UNI burned with protocol fees, on chains where the fee switch is on.",
+        "ProtocolRevenue": "Protocol makes no revenue.",
+        "HoldersRevenue": "Uniswap v4's share of the UNI burned with protocol fees, on chains where the fee switch is on.",
+        "SupplySideRevenue": "Uniswap v4 swap fees kept by liquidity providers: the fees minus the v4 share of the UNI burn.",
+        "Volume": "Swap volume, excluding wash trading and swaps settled with no tokens changing hands."
+      },
+      "marketShare": 16.9
+    },
+    {
+      "name": "PancakeSwap AMM V3",
+      "displayName": "PancakeSwap AMM V3",
+      "logo": "https://icons.llamao.fi/icons/protocols/pancakeswap-amm-v3",
+      "category": "Dexs",
+      "chains": [
+        "BSC",
+        "Ethereum",
+        "Polygon zkEVM",
+        "ZKsync Era",
+        "Arbitrum",
+        "Linea",
+        "Base",
+        "opBNB",
+        "Solana",
+        "Monad",
+        "Robinhood Chain"
+      ],
+      "total24h": 431811087,
+      "total7d": 3281180824,
+      "total30d": 19074515918,
+      "totalAllTime": 1005649231402,
       "change1d": null,
-      "change7d": 29.38,
-      "change1m": 32.72,
-      "slug": "kalshi",
-      "methodology": {},
-      "marketShare": 17.7
+      "change7d": -38.01,
+      "change1m": -65.15,
+      "slug": "pancakeswap-amm-v3",
+      "methodology": {
+        "UserFees": "All trading fees paid by users",
+        "Fees": "Total trading fees - sum of LP fees and protocol fees. LP fees vary by pool type (0.25% for most pools, with some special pools having different rates). Protocol fees are 0.05% for most pools.",
+        "Revenue": "Pancakeswap collects amount of swap fees for Treasury and buy back CAKE.",
+        "ProtocolRevenue": "Swap fees collected by Pancakeswap - distribute to Treasury",
+        "HoldersRevenue": "Swap fees collected to buyback and burn CAKE: 15% fees in 0.01%, 0.05% tier pools, 23% fees in 0.25%, 1% tier pools while a pool runs its default protocol fee; pools moved to the 12% protocol fee by The Flip (from November 2026) send it all to Treasury",
+        "SupplySideRevenue": "Fees distributed to LPs"
+      },
+      "marketShare": 11.9
     },
     {
       "name": "Uniswap V3",
@@ -111,13 +194,13 @@
         "Redbelly",
         "Elysium"
       ],
-      "total24h": 651885230,
-      "total7d": 6124962552,
-      "total30d": 34694610051,
-      "totalAllTime": 2927338601460,
-      "change1d": 17.15,
-      "change7d": -54.97,
-      "change1m": -29.96,
+      "total24h": 370501916,
+      "total7d": 5416018590,
+      "total30d": 31282139501,
+      "totalAllTime": 2927709103376,
+      "change1d": -43.16,
+      "change7d": -65.68,
+      "change1m": -90.21,
       "slug": "uniswap-v3",
       "methodology": {
         "UserFees": "User pays fees on each swap.",
@@ -128,90 +211,7 @@
         "SupplySideRevenue": "Uniswap v3 swap fees kept by liquidity providers: the fees minus the v3 share of the UNI burn.",
         "Volume": "Swap volume, excluding wash trading: pools whose daily trades come from too few distinct addresses to be organic, unless every pool token is a core asset or CoinGecko-listed."
       },
-      "marketShare": 16.1
-    },
-    {
-      "name": "Uniswap V4",
-      "displayName": "Uniswap V4",
-      "logo": "https://icons.llamao.fi/icons/protocols/uniswap-v4",
-      "category": "Dexs",
-      "chains": [
-        "Ethereum",
-        "OP Mainnet",
-        "Base",
-        "Arbitrum",
-        "Polygon",
-        "Blast",
-        "Zora",
-        "World Chain",
-        "Ink",
-        "Soneium",
-        "Avalanche",
-        "BSC",
-        "Unichain",
-        "Monad",
-        "X Layer",
-        "MegaETH",
-        "Robinhood Chain",
-        "Tempo",
-        "Celo",
-        "Arc",
-        "Elysium"
-      ],
-      "total24h": 645041760,
-      "total7d": 4864993353,
-      "total30d": 27712808366,
-      "totalAllTime": 515002764368,
-      "change1d": -5.01,
-      "change7d": -49.36,
-      "change1m": -41.38,
-      "slug": "uniswap-v4",
-      "methodology": {
-        "UserFees": "Swap fees paid by users, excluding wash trading and swaps settled with no tokens changing hands.",
-        "Fees": "Swap fees paid by users, excluding wash trading and swaps settled with no tokens changing hands.",
-        "Revenue": "Uniswap v4's share of the UNI burned with protocol fees, on chains where the fee switch is on.",
-        "ProtocolRevenue": "Protocol makes no revenue.",
-        "HoldersRevenue": "Uniswap v4's share of the UNI burned with protocol fees, on chains where the fee switch is on.",
-        "SupplySideRevenue": "Uniswap v4 swap fees kept by liquidity providers: the fees minus the v4 share of the UNI burn.",
-        "Volume": "Swap volume, excluding wash trading and swaps settled with no tokens changing hands."
-      },
-      "marketShare": 16.0
-    },
-    {
-      "name": "PancakeSwap AMM V3",
-      "displayName": "PancakeSwap AMM V3",
-      "logo": "https://icons.llamao.fi/icons/protocols/pancakeswap-amm-v3",
-      "category": "Dexs",
-      "chains": [
-        "BSC",
-        "Ethereum",
-        "Polygon zkEVM",
-        "ZKsync Era",
-        "Arbitrum",
-        "Linea",
-        "Base",
-        "opBNB",
-        "Solana",
-        "Monad",
-        "Robinhood Chain"
-      ],
-      "total24h": 318154201,
-      "total7d": 3545991896,
-      "total30d": 19881840477,
-      "totalAllTime": 1005217420315,
-      "change1d": null,
-      "change7d": -63,
-      "change1m": -51.11,
-      "slug": "pancakeswap-amm-v3",
-      "methodology": {
-        "UserFees": "All trading fees paid by users",
-        "Fees": "Total trading fees - sum of LP fees and protocol fees. LP fees vary by pool type (0.25% for most pools, with some special pools having different rates). Protocol fees are 0.05% for most pools.",
-        "Revenue": "Pancakeswap collects amount of swap fees for Treasury and buy back CAKE.",
-        "ProtocolRevenue": "Swap fees collected by Pancakeswap - distribute to Treasury",
-        "HoldersRevenue": "Swap fees collected to buyback and burn CAKE: 15% fees in 0.01%, 0.05% tier pools, 23% fees in 0.25%, 1% tier pools while a pool runs its default protocol fee; pools moved to the 12% protocol fee by The Flip (from November 2026) send it all to Treasury",
-        "SupplySideRevenue": "Fees distributed to LPs"
-      },
-      "marketShare": 7.9
+      "marketShare": 10.2
     },
     {
       "name": "Metric V1",
@@ -231,13 +231,13 @@
         "Avalanche",
         "Elysium"
       ],
-      "total24h": 279747972,
-      "total7d": 2375229899,
-      "total30d": 9988971409,
-      "totalAllTime": 15884747407.7,
-      "change1d": 59.27,
-      "change7d": -44.01,
-      "change1m": 7.25,
+      "total24h": 247827668,
+      "total7d": 2241027820,
+      "total30d": 9837754622,
+      "totalAllTime": 16132575075.7,
+      "change1d": -11.41,
+      "change7d": -35.13,
+      "change1m": -37.89,
       "slug": "metric-v1",
       "methodology": {
         "UserFees": "Fees traders pay on every swap, built into the quoted price: the half spread, any extra per-bin fee and any notional fee.",
@@ -248,7 +248,7 @@
         "SupplySideRevenue": "Swap fees kept by liquidity providers in the pool's bins, plus the pool curator's configured share of the spread and of any notional fee.",
         "Volume": "Sum of all input token amounts from Swap events across every pool created by Metric. Pools are discovered on-chain from factory contract's PoolCreated event."
       },
-      "marketShare": 6.9
+      "marketShare": 6.8
     },
     {
       "name": "THORChain DEX",
@@ -258,13 +258,13 @@
       "chains": [
         "THORChain"
       ],
-      "total24h": 239309035,
-      "total7d": 1404615529,
-      "total30d": 4893761408,
-      "totalAllTime": 133374169961,
-      "change1d": null,
-      "change7d": 6.96,
-      "change1m": 477.51,
+      "total24h": 227323272,
+      "total7d": 1705542288,
+      "total30d": 5318435895,
+      "totalAllTime": 133825342882,
+      "change1d": 1.55,
+      "change7d": 51.3,
+      "change1m": 757.87,
       "slug": "thorchain-dex",
       "methodology": {
         "UserFees": "Swap fees paid by users",
@@ -275,52 +275,50 @@
         "SupplySideRevenue": "Liquidity providers revenue",
         "Volume": "Total USD value of swaps executed through THORChain's liquidity pools, sourced from THORChain Midgard. Every swap routes through native RUNE and settles on the THORChain L1, so volume is reported on the THORChain chain. Daily RUNE-denominated swap volume is converted to USD using that day's RUNE price."
       },
-      "marketShare": 5.9
+      "marketShare": 6.2
     },
     {
-      "name": "Orca DEX",
-      "displayName": "Orca DEX",
-      "logo": "https://icons.llamao.fi/icons/protocols/orca-dex",
+      "name": "Hyperliquid Spot Orderbook",
+      "displayName": "Hyperliquid Spot Orderbook",
+      "logo": "https://icons.llamao.fi/icons/protocols/hyperliquid",
       "category": "Dexs",
       "chains": [
-        "Solana",
-        "Eclipse"
+        "Hyperliquid L1"
       ],
-      "total24h": 139527191,
-      "total7d": 1280507083,
-      "total30d": 6516638676,
-      "totalAllTime": 512961285523,
-      "change1d": 2.84,
-      "change7d": -50,
-      "change1m": -40.98,
-      "slug": "orca-dex",
+      "total24h": 147688424,
+      "total7d": 880415601,
+      "total30d": 5168264868,
+      "totalAllTime": 178082966085,
+      "change1d": null,
+      "change7d": -52.52,
+      "change1m": -65.79,
+      "slug": "hyperliquid-spot-orderbook",
       "methodology": {
-        "UserFees": "All swap fees paid by traders.",
-        "Fees": "All swap fees paid by traders, including the volatility surcharge on adaptive-fee pools.",
-        "Revenue": "The 13% of swap fees Orca takes on every pool. Of the total fees, 12% is the treasury share and 1% is donated to the Orca Climate Fund.",
-        "ProtocolRevenue": "The treasury share not sent to xORCA: the Team's 80% and the Buyback Account's 10% of the 12%, plus the 1% Climate Fund donation (11.8% of swap fees).",
-        "HoldersRevenue": "10% of the 12% treasury share (1.2% of swap fees), used to buy ORCA and deposit it into the xORCA vault. 10% from 30 October 2026 after the October 2026 tokenholder vote, 40% from 13 January 2026, 20% before.",
-        "SupplySideRevenue": "The 87% of swap fees that accrues to liquidity providers.",
-        "Volume": "Total swap volume across all Orca Whirlpools."
+        "UserFees": "Swap fees paid by users",
+        "Fees": "Include spot trading fees (builder code fees included), unit protocol fees, and HYPE burned in successful HIP-1 token-deployment auctions, excluding perps fees.",
+        "Revenue": "97% of spot trading fees before 30 Aug 2025 and 99% thereafter, after builder code fees and maker rebates, go to Assistance Fund for buying HYPE tokens, excluding unit protocol fees; HYPE paid in successful HIP-1 token-deployment auctions is burned.",
+        "ProtocolRevenue": "Protocol doesn't keep any fees.",
+        "HoldersRevenue": "97% of spot trading fees before 30 Aug 2025 and 99% thereafter, after builder code fees and maker rebates, go to Assistance Fund for buying HYPE tokens, excluding unit protocol fees; HYPE paid in successful HIP-1 token-deployment auctions is permanently burned.",
+        "SupplySideRevenue": "1% of spot fees after builder code fees and maker rebates go to HLP Vault suppliers (3% before 30 Aug 2025), plus fees for unit protocol, spot builder code fees and spot maker rebates."
       },
-      "marketShare": 3.5
+      "marketShare": 4.1
     },
     {
-      "name": "Flashnet",
-      "displayName": "Flashnet",
-      "logo": "https://icons.llamao.fi/icons/protocols/flashnet",
+      "name": "PumpSwap",
+      "displayName": "PumpSwap",
+      "logo": "https://icons.llamao.fi/icons/protocols/pumpswap",
       "category": "Dexs",
       "chains": [
-        "Spark"
+        "Solana"
       ],
-      "total24h": 128240166,
-      "total7d": 1077876702,
-      "total30d": 3205562637,
-      "totalAllTime": 16976213246,
-      "change1d": 1.96,
-      "change7d": -3.29,
-      "change1m": 186.83,
-      "slug": "flashnet",
+      "total24h": 139668933,
+      "total7d": 652383390,
+      "total30d": 5342048543,
+      "totalAllTime": 297843341704,
+      "change1d": null,
+      "change7d": 12.6,
+      "change1m": 17.67,
+      "slug": "pumpswap",
       "methodology": {
         "UserFees": "Swap fees paid by users",
         "Fees": "Swap fees paid by users",
@@ -328,9 +326,9 @@
         "ProtocolRevenue": "Percentage of swap fees going to treasury",
         "HoldersRevenue": "Money going to governance token holders",
         "SupplySideRevenue": "Liquidity providers revenue",
-        "Volume": "Flashnet DEX volume"
+        "Volume": "Quote-side amount of every trade on PumpSwap pools, priced by DefiLlama, for pools with TVL >= $5,000 and at least 50 unique traders. This filters out wash trading pools."
       },
-      "marketShare": 3.2
+      "marketShare": 3.8
     },
     {
       "name": "NEAR Intents",
@@ -340,16 +338,16 @@
       "chains": [
         "Near"
       ],
-      "total24h": 124121562,
-      "total7d": 931903563,
-      "total30d": 4175713586,
-      "totalAllTime": 39780074799,
+      "total24h": 129319258,
+      "total7d": 855229800,
+      "total30d": 4163309021,
+      "totalAllTime": 39909394057,
       "change1d": null,
-      "change7d": -50.44,
-      "change1m": 10.44,
+      "change7d": -37.22,
+      "change1m": -8.75,
       "slug": "near-intents",
       "methodology": {},
-      "marketShare": 3.1
+      "marketShare": 3.6
     },
     {
       "name": "Polymarket US",
@@ -359,19 +357,44 @@
       "chains": [
         "Off Chain"
       ],
-      "total24h": 121729232,
-      "total7d": 714620778,
-      "total30d": 3245911993,
-      "totalAllTime": 15789501331.72,
+      "total24h": 126153903,
+      "total7d": 718894817,
+      "total30d": 3269612124,
+      "totalAllTime": 15927613295.72,
       "change1d": null,
-      "change7d": 48.37,
-      "change1m": 12.49,
+      "change7d": -5.74,
+      "change1m": 10.26,
       "slug": "polymarket-us",
       "methodology": {
         "Volume": "The total volume of trades on Polymarket US per UTC day, taken from the exchange's daily time-and-sales files (17:00 ET to 17:00 ET trading days) and filtered by trade time",
         "NotionalVolume": "The total notional volume of trades on Polymarket US per UTC day, taken from the exchange's daily time-and-sales files (17:00 ET to 17:00 ET trading days) and filtered by trade time",
         "Fees": "Taker fees computed as Θ × C × p × (1 - p), where C is contracts and p is trade price. Θ = 0.0695 from 11:59 PM ET 2026-09-16, Θ = 0.06 from 12:00 AM ET 2026-07-01, Θ = 0.05 from 2026-04-04, flat 1% from 2026-01-09 to 2026-04-03. Table Tennis markets pay Θ = 0.10 from 10:00 AM ET 2026-10-07 until 1:00 PM ET 2026-11-06. From 1:00 PM ET 2026-11-06 Θ is set per account by trailing 30-day taker volume (0.095 below $10k down to 0.0695 at $250k+); the public trade files carry no account, so the lowest tier (0.0695) is applied to every trade and fees from that date are a lower bound. Combo trades (launched 2026-08-11) use the same formula until 11:59 PM ET 2026-09-24, then pay C × p × [Θ × (1 - p) + k × (1 - p)^4], with k = 0.04, raised to 0.06 from 10:00 AM ET 2026-10-01, to 0.085 from 10:00 PM ET 2026-10-28 and back to 0.06 from 1:00 PM ET 2026-11-11. Revenue breakdowns are not available due to lack of per-trader volume data.",
         "UserFees": "Taker fees paid by users, computed as Θ × C × p × (1 - p), where C is contracts and p is trade price. Θ = 0.0695 from 11:59 PM ET 2026-09-16, Θ = 0.06 from 12:00 AM ET 2026-07-01, Θ = 0.05 from 2026-04-04, flat 1% from 2026-01-09 to 2026-04-03. Table Tennis markets pay Θ = 0.10 from 10:00 AM ET 2026-10-07 until 1:00 PM ET 2026-11-06. From 1:00 PM ET 2026-11-06 Θ is set per account by trailing 30-day taker volume (0.095 below $10k down to 0.0695 at $250k+); the public trade files carry no account, so the lowest tier (0.0695) is applied to every trade and fees from that date are a lower bound. Combo trades (launched 2026-08-11) use the same formula until 11:59 PM ET 2026-09-24, then pay C × p × [Θ × (1 - p) + k × (1 - p)^4], with k = 0.04, raised to 0.06 from 10:00 AM ET 2026-10-01, to 0.085 from 10:00 PM ET 2026-10-28 and back to 0.06 from 1:00 PM ET 2026-11-11. Revenue breakdowns are not available due to lack of per-trader volume data."
+      }
+    },
+    {
+      "name": "BisonFi",
+      "displayName": "BisonFi",
+      "logo": "https://icons.llamao.fi/icons/protocols/bisonfi",
+      "category": "Dexs",
+      "chains": [
+        "Solana"
+      ],
+      "total24h": 111447631,
+      "total7d": 893097031,
+      "total30d": 4731426898,
+      "totalAllTime": 96050085150,
+      "change1d": null,
+      "change7d": -27.35,
+      "change1m": -63.01,
+      "slug": "bisonfi",
+      "methodology": {
+        "UserFees": "Swap fees paid by users",
+        "Fees": "Swap fees paid by users",
+        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
+        "ProtocolRevenue": "Percentage of swap fees going to treasury",
+        "HoldersRevenue": "Money going to governance token holders",
+        "SupplySideRevenue": "Liquidity providers revenue"
       }
     },
     {
@@ -382,13 +405,13 @@
       "chains": [
         "Solana"
       ],
-      "total24h": 111990616,
-      "total7d": 996675662,
-      "total30d": 4496105022,
-      "totalAllTime": 734072297134,
-      "change1d": -1.23,
-      "change7d": -41.47,
-      "change1m": -30.32,
+      "total24h": 95445403,
+      "total7d": 956988380,
+      "total30d": 4382558659,
+      "totalAllTime": 734167742537,
+      "change1d": -14.77,
+      "change7d": -29.37,
+      "change1m": -54.33,
       "slug": "raydium-amm",
       "methodology": {
         "UserFees": "Total fees paid by users. Varies by pool: 0.25% for AMM, variable tiers for CLMM/CPMM.",
@@ -407,41 +430,95 @@
       "chains": [
         "Solana"
       ],
-      "total24h": 107975687,
-      "total7d": 579685751,
-      "total30d": 3009006837,
-      "totalAllTime": 106392720899,
+      "total24h": 94898056,
+      "total7d": 591179819,
+      "total30d": 2976600756,
+      "totalAllTime": 106487618955,
       "change1d": null,
-      "change7d": 21.24,
-      "change1m": -12.03,
+      "change7d": 13.78,
+      "change1m": -25.46,
       "slug": "pump.fun",
       "methodology": {
         "Volume": "Quote-asset side of every trade on pump.fun bonding curves: SOL, or the Custom Pair quote asset (USDC, tokenized stocks, WBTC, PUMP, other pump.fun coins, ...) since May 2026, priced by DefiLlama."
       }
     },
     {
-      "name": "Hyperliquid Spot Orderbook",
-      "displayName": "Hyperliquid Spot Orderbook",
-      "logo": "https://icons.llamao.fi/icons/protocols/hyperliquid",
+      "name": "Orca DEX",
+      "displayName": "Orca DEX",
+      "logo": "https://icons.llamao.fi/icons/protocols/orca-dex",
       "category": "Dexs",
       "chains": [
-        "Hyperliquid L1"
+        "Solana",
+        "Eclipse"
       ],
-      "total24h": 92575984,
-      "total7d": 1043757155,
-      "total30d": 5452347858,
-      "totalAllTime": 177935277661,
+      "total24h": 92970435,
+      "total7d": 1178950663,
+      "total30d": 6252561511,
+      "totalAllTime": 513054255958,
+      "change1d": -33.37,
+      "change7d": -52.21,
+      "change1m": -73.96,
+      "slug": "orca-dex",
+      "methodology": {
+        "UserFees": "All swap fees paid by traders.",
+        "Fees": "All swap fees paid by traders, including the volatility surcharge on adaptive-fee pools.",
+        "Revenue": "The 13% of swap fees Orca takes on every pool. Of the total fees, 12% is the treasury share and 1% is donated to the Orca Climate Fund.",
+        "ProtocolRevenue": "The treasury share not sent to xORCA: the Team's 80% and the Buyback Account's 10% of the 12%, plus the 1% Climate Fund donation (11.8% of swap fees).",
+        "HoldersRevenue": "10% of the 12% treasury share (1.2% of swap fees), used to buy ORCA and deposit it into the xORCA vault. 10% from 30 October 2026 after the October 2026 tokenholder vote, 40% from 13 January 2026, 20% before.",
+        "SupplySideRevenue": "The 87% of swap fees that accrues to liquidity providers.",
+        "Volume": "Total swap volume across all Orca Whirlpools."
+      }
+    },
+    {
+      "name": "Meteora DLMM",
+      "displayName": "Meteora DLMM",
+      "logo": "https://icons.llamao.fi/icons/protocols/meteora",
+      "category": "Dexs",
+      "chains": [
+        "Solana"
+      ],
+      "total24h": 91808872,
+      "total7d": 642629311,
+      "total30d": 3825748717,
+      "totalAllTime": 230822271283,
       "change1d": null,
-      "change7d": -76.61,
-      "change1m": -11.37,
-      "slug": "hyperliquid-spot-orderbook",
+      "change7d": -5.17,
+      "change1m": -29.53,
+      "slug": "meteora-dlmm",
       "methodology": {
         "UserFees": "Swap fees paid by users",
-        "Fees": "Include spot trading fees (builder code fees included), unit protocol fees, and HYPE burned in successful HIP-1 token-deployment auctions, excluding perps fees.",
-        "Revenue": "97% of spot trading fees before 30 Aug 2025 and 99% thereafter, after builder code fees and maker rebates, go to Assistance Fund for buying HYPE tokens, excluding unit protocol fees; HYPE paid in successful HIP-1 token-deployment auctions is burned.",
-        "ProtocolRevenue": "Protocol doesn't keep any fees.",
-        "HoldersRevenue": "97% of spot trading fees before 30 Aug 2025 and 99% thereafter, after builder code fees and maker rebates, go to Assistance Fund for buying HYPE tokens, excluding unit protocol fees; HYPE paid in successful HIP-1 token-deployment auctions is permanently burned.",
-        "SupplySideRevenue": "1% of spot fees after builder code fees and maker rebates go to HLP Vault suppliers (3% before 30 Aug 2025), plus fees for unit protocol, spot builder code fees and spot maker rebates."
+        "Fees": "Swap fees paid by users",
+        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
+        "ProtocolRevenue": "Percentage of swap fees going to treasury",
+        "HoldersRevenue": "Money going to governance token holders",
+        "SupplySideRevenue": "Liquidity providers revenue",
+        "Volume": "Value of the tokens traders sold in Meteora DLMM swaps, taken from decoded onchain swaps and valued at the time of each swap. Exact-out and price-impact swaps, which have no decoded trade row, come from the DLMM swap events and are valued at the average price of the same pool that day. Pools blacklisted by Meteora are excluded."
+      }
+    },
+    {
+      "name": "Flashnet",
+      "displayName": "Flashnet",
+      "logo": "https://icons.llamao.fi/icons/protocols/flashnet",
+      "category": "Dexs",
+      "chains": [
+        "Spark"
+      ],
+      "total24h": 87549920,
+      "total7d": 1041461363,
+      "total30d": 3203073463,
+      "totalAllTime": 17063763166,
+      "change1d": -31.73,
+      "change7d": -29.38,
+      "change1m": -2.76,
+      "slug": "flashnet",
+      "methodology": {
+        "UserFees": "Swap fees paid by users",
+        "Fees": "Swap fees paid by users",
+        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
+        "ProtocolRevenue": "Percentage of swap fees going to treasury",
+        "HoldersRevenue": "Money going to governance token holders",
+        "SupplySideRevenue": "Liquidity providers revenue",
+        "Volume": "Flashnet DEX volume"
       }
     },
     {
@@ -455,13 +532,13 @@
         "Arc",
         "Robinhood Chain"
       ],
-      "total24h": 88610451,
-      "total7d": 756037114,
-      "total30d": 3581811808,
-      "totalAllTime": 113509293363,
-      "change1d": -3.3,
-      "change7d": -28.72,
-      "change1m": -32.52,
+      "total24h": 87069367,
+      "total7d": 742134932,
+      "total30d": 3516556168,
+      "totalAllTime": 113596362730,
+      "change1d": -1.74,
+      "change7d": -13.77,
+      "change1m": -42.84,
       "slug": "pancakeswap-infinity",
       "methodology": {
         "UserFees": "Swap fees paid by users",
@@ -473,29 +550,71 @@
       }
     },
     {
-      "name": "PumpSwap",
-      "displayName": "PumpSwap",
-      "logo": "https://icons.llamao.fi/icons/protocols/pumpswap",
+      "name": "Aerodrome Slipstream",
+      "displayName": "Aerodrome Slipstream",
+      "logo": "https://icons.llamao.fi/icons/protocols/aerodrome",
       "category": "Dexs",
       "chains": [
-        "Solana"
+        "Base"
       ],
-      "total24h": 86716819,
-      "total7d": 636753700,
-      "total30d": 5321077446,
-      "totalAllTime": 297703672771,
-      "change1d": null,
-      "change7d": -47.8,
-      "change1m": -38.3,
-      "slug": "pumpswap",
+      "total24h": 70767269,
+      "total7d": 669388577,
+      "total30d": 3326087440,
+      "totalAllTime": 438083245044,
+      "change1d": 31.34,
+      "change7d": -51.45,
+      "change1m": -67.45,
+      "slug": "aerodrome-slipstream",
       "methodology": {
         "UserFees": "Swap fees paid by users",
-        "Fees": "Swap fees paid by users",
-        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
-        "ProtocolRevenue": "Percentage of swap fees going to treasury",
-        "HoldersRevenue": "Money going to governance token holders",
-        "SupplySideRevenue": "Liquidity providers revenue",
-        "Volume": "Quote-side amount of every trade on PumpSwap pools, priced by DefiLlama, for pools with TVL >= $5,000 and at least 50 unique traders. This filters out wash trading pools."
+        "Fees": "Swap fees paid by traders, plus bribes deposited for veAERO voters until voting ended with the Aero upgrade on 2026-10-22.",
+        "Revenue": "Swap fees earned by liquidity staked in gauges plus the cut taken from unstaked liquidity, and bribes, paid to veAERO voters, plus those staked-liquidity fees locked in the gauges since their last fee distribution on 2026-10-15.",
+        "ProtocolRevenue": "Swap fees of liquidity staked in gauges, plus the cut taken from unstaked liquidity, since the gauges last distributed fees on 2026-10-15, locked in the gauges until the Aero Foundation reclaims them. Zero before.",
+        "HoldersRevenue": "Swap fees earned by liquidity staked in gauges plus the cut taken from unstaked liquidity until the gauges last distributed fees on 2026-10-15, plus bribes until voting ended on 2026-10-22, all paid to veAERO voters.",
+        "SupplySideRevenue": "Swap fees kept by liquidity providers that do not stake in a gauge, after the unstaked fee cut.",
+        "Volume": "Swap volume on Aerodrome Slipstream (concentrated liquidity) pools, excluding wash trading."
+      }
+    },
+    {
+      "name": "Polymarket International",
+      "displayName": "Polymarket International",
+      "logo": "https://icons.llamao.fi/icons/protocols/polymarket-international",
+      "category": "Prediction Market",
+      "chains": [
+        "Polygon"
+      ],
+      "total24h": 70157006,
+      "total7d": 447782687,
+      "total30d": 2335101182,
+      "totalAllTime": 51432917678,
+      "change1d": null,
+      "change7d": -22.29,
+      "change1m": -23.14,
+      "slug": "polymarket-international",
+      "methodology": {}
+    },
+    {
+      "name": "Unit",
+      "displayName": "Unit",
+      "logo": "https://icons.llamao.fi/icons/protocols/unit",
+      "category": "Bridge",
+      "chains": [
+        "Hyperliquid L1"
+      ],
+      "total24h": 69440740,
+      "total7d": 427338079,
+      "total30d": 2604172686,
+      "totalAllTime": 9648632784,
+      "change1d": null,
+      "change7d": -64.59,
+      "change1m": -49.55,
+      "slug": "unit",
+      "methodology": {
+        "Volume": "Hyperliquid spot trading volume from tokens were deployed by Unit protocol.",
+        "Fees": "Trading fees from spot token volume where Hyperunit is the deployer of the token, excluding builder code fees.",
+        "Revenue": "Trading fees from spot token volume where Hyperunit is the deployer of the token.",
+        "ProtocolRevenue": "Trading fees from spot token volume where Hyperunit is the deployer of the token.",
+        "HoldersRevenue": "No Token Holders Revenue."
       }
     },
     {
@@ -526,13 +645,13 @@
         "BSC",
         "Etherlink"
       ],
-      "total24h": 85502566,
-      "total7d": 782509919,
-      "total30d": 4762835554,
-      "totalAllTime": 370027560754,
-      "change1d": -1.33,
-      "change7d": -54.4,
-      "change1m": -12.48,
+      "total24h": 59461404,
+      "total7d": 673228787,
+      "total30d": 3974861078,
+      "totalAllTime": 370087022158,
+      "change1d": -30.46,
+      "change7d": -64.76,
+      "change1m": -92.98,
       "slug": "curve-dex",
       "methodology": {
         "UserFees": "Swap fees paid by traders.",
@@ -545,175 +664,6 @@
       }
     },
     {
-      "name": "BisonFi",
-      "displayName": "BisonFi",
-      "logo": "https://icons.llamao.fi/icons/protocols/bisonfi",
-      "category": "Dexs",
-      "chains": [
-        "Solana"
-      ],
-      "total24h": 81424257,
-      "total7d": 935046296,
-      "total30d": 4921239468,
-      "totalAllTime": 95938637519,
-      "change1d": null,
-      "change7d": -60.55,
-      "change1m": -60.39,
-      "slug": "bisonfi",
-      "methodology": {
-        "UserFees": "Swap fees paid by users",
-        "Fees": "Swap fees paid by users",
-        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
-        "ProtocolRevenue": "Percentage of swap fees going to treasury",
-        "HoldersRevenue": "Money going to governance token holders",
-        "SupplySideRevenue": "Liquidity providers revenue"
-      }
-    },
-    {
-      "name": "Meteora DLMM",
-      "displayName": "Meteora DLMM",
-      "logo": "https://icons.llamao.fi/icons/protocols/meteora",
-      "category": "Dexs",
-      "chains": [
-        "Solana"
-      ],
-      "total24h": 78640118,
-      "total7d": 647639458,
-      "total30d": 3864217432,
-      "totalAllTime": 230730462411,
-      "change1d": null,
-      "change7d": -55.8,
-      "change1m": -10.94,
-      "slug": "meteora-dlmm",
-      "methodology": {
-        "UserFees": "Swap fees paid by users",
-        "Fees": "Swap fees paid by users",
-        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
-        "ProtocolRevenue": "Percentage of swap fees going to treasury",
-        "HoldersRevenue": "Money going to governance token holders",
-        "SupplySideRevenue": "Liquidity providers revenue",
-        "Volume": "Value of the tokens traders sold in Meteora DLMM swaps, taken from decoded onchain swaps and valued at the time of each swap. Exact-out and price-impact swaps, which have no decoded trade row, come from the DLMM swap events and are valued at the average price of the same pool that day. Pools blacklisted by Meteora are excluded."
-      }
-    },
-    {
-      "name": "Polymarket International",
-      "displayName": "Polymarket International",
-      "logo": "https://icons.llamao.fi/icons/protocols/polymarket-international",
-      "category": "Prediction Market",
-      "chains": [
-        "Polygon"
-      ],
-      "total24h": 74443192,
-      "total7d": 467906965,
-      "total30d": 2356227443,
-      "totalAllTime": 51362760672,
-      "change1d": null,
-      "change7d": 12.6,
-      "change1m": -30.74,
-      "slug": "polymarket-international",
-      "methodology": {}
-    },
-    {
-      "name": "Project X",
-      "displayName": "Project X",
-      "logo": "https://icons.llamao.fi/icons/protocols/project-x",
-      "category": "Dexs",
-      "chains": [
-        "Hyperliquid L1"
-      ],
-      "total24h": 67611649,
-      "total7d": 419919262,
-      "total30d": 2156866911,
-      "totalAllTime": 48169725099,
-      "change1d": 44.1,
-      "change7d": -26.77,
-      "change1m": 55.95,
-      "slug": "project-x",
-      "methodology": {
-        "UserFees": "Swap fees paid by users",
-        "Fees": "Swap fees paid by users",
-        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
-        "ProtocolRevenue": "Percentage of swap fees going to treasury",
-        "HoldersRevenue": "Money going to governance token holders",
-        "SupplySideRevenue": "Liquidity providers revenue"
-      }
-    },
-    {
-      "name": "Aerodrome Slipstream",
-      "displayName": "Aerodrome Slipstream",
-      "logo": "https://icons.llamao.fi/icons/protocols/aerodrome",
-      "category": "Dexs",
-      "chains": [
-        "Base"
-      ],
-      "total24h": 53880983,
-      "total7d": 744375520,
-      "total30d": 3472722283,
-      "totalAllTime": 438012477775,
-      "change1d": -36.58,
-      "change7d": -68.57,
-      "change1m": -73.74,
-      "slug": "aerodrome-slipstream",
-      "methodology": {
-        "UserFees": "Swap fees paid by users",
-        "Fees": "Swap fees paid by traders, plus bribes deposited for veAERO voters until voting ended with the Aero upgrade on 2026-10-22.",
-        "Revenue": "Swap fees earned by liquidity staked in gauges plus the cut taken from unstaked liquidity, and bribes, paid to veAERO voters, plus those staked-liquidity fees locked in the gauges since their last fee distribution on 2026-10-15.",
-        "ProtocolRevenue": "Swap fees of liquidity staked in gauges, plus the cut taken from unstaked liquidity, since the gauges last distributed fees on 2026-10-15, locked in the gauges until the Aero Foundation reclaims them. Zero before.",
-        "HoldersRevenue": "Swap fees earned by liquidity staked in gauges plus the cut taken from unstaked liquidity until the gauges last distributed fees on 2026-10-15, plus bribes until voting ended on 2026-10-22, all paid to veAERO voters.",
-        "SupplySideRevenue": "Swap fees kept by liquidity providers that do not stake in a gauge, after the unstaked fee cut.",
-        "Volume": "Swap volume on Aerodrome Slipstream (concentrated liquidity) pools, excluding wash trading."
-      }
-    },
-    {
-      "name": "Manifest Trade",
-      "displayName": "Manifest Trade",
-      "logo": "https://icons.llamao.fi/icons/protocols/manifest-trade",
-      "category": "Dexs",
-      "chains": [
-        "Solana"
-      ],
-      "total24h": 52726398,
-      "total7d": 553335791,
-      "total30d": 2610703811,
-      "totalAllTime": 44161052729,
-      "change1d": 10.29,
-      "change7d": -49.38,
-      "change1m": -72.13,
-      "slug": "manifest-trade",
-      "methodology": {
-        "UserFees": "Swap fees paid by users",
-        "Fees": "Swap fees paid by users",
-        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
-        "ProtocolRevenue": "Percentage of swap fees going to treasury",
-        "HoldersRevenue": "Money going to governance token holders",
-        "SupplySideRevenue": "Liquidity providers revenue"
-      }
-    },
-    {
-      "name": "Unit",
-      "displayName": "Unit",
-      "logo": "https://icons.llamao.fi/icons/protocols/unit",
-      "category": "Bridge",
-      "chains": [
-        "Hyperliquid L1"
-      ],
-      "total24h": 42741919,
-      "total7d": 554002139,
-      "total30d": 2672380755,
-      "totalAllTime": 9579192044,
-      "change1d": null,
-      "change7d": -80.4,
-      "change1m": -20.09,
-      "slug": "unit",
-      "methodology": {
-        "Volume": "Hyperliquid spot trading volume from tokens were deployed by Unit protocol.",
-        "Fees": "Trading fees from spot token volume where Hyperunit is the deployer of the token, excluding builder code fees.",
-        "Revenue": "Trading fees from spot token volume where Hyperunit is the deployer of the token.",
-        "ProtocolRevenue": "Trading fees from spot token volume where Hyperunit is the deployer of the token.",
-        "HoldersRevenue": "No Token Holders Revenue."
-      }
-    },
-    {
       "name": "Scorch",
       "displayName": "Scorch",
       "logo": "https://icons.llamao.fi/icons/protocols/scorch",
@@ -721,90 +671,14 @@
       "chains": [
         "Solana"
       ],
-      "total24h": 39540089,
-      "total7d": 658478667,
-      "total30d": 2706625035,
-      "totalAllTime": 18497033498,
+      "total24h": 53526576,
+      "total7d": 584146124,
+      "total30d": 2566090607,
+      "totalAllTime": 18550560074,
       "change1d": null,
-      "change7d": -73.16,
-      "change1m": -55.83,
+      "change7d": -58.14,
+      "change1m": -72.42,
       "slug": "scorch",
-      "methodology": {
-        "UserFees": "Swap fees paid by users",
-        "Fees": "Swap fees paid by users",
-        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
-        "ProtocolRevenue": "Percentage of swap fees going to treasury",
-        "HoldersRevenue": "Money going to governance token holders",
-        "SupplySideRevenue": "Liquidity providers revenue"
-      }
-    },
-    {
-      "name": "SUNSwap V3",
-      "displayName": "SUNSwap V3",
-      "logo": "https://icons.llamao.fi/icons/protocols/sunswap-v3",
-      "category": "Dexs",
-      "chains": [
-        "Tron"
-      ],
-      "total24h": 29616698,
-      "total7d": 203096709,
-      "total30d": 1802058520,
-      "totalAllTime": 67416093188,
-      "change1d": null,
-      "change7d": -50.64,
-      "change1m": -60.59,
-      "slug": "sunswap-v3",
-      "methodology": {
-        "UserFees": "Swap fees paid by users",
-        "Fees": "Swap fees paid by users",
-        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
-        "ProtocolRevenue": "Percentage of swap fees going to treasury",
-        "HoldersRevenue": "Money going to governance token holders",
-        "SupplySideRevenue": "Liquidity providers revenue"
-      }
-    },
-    {
-      "name": "FermiSwap",
-      "displayName": "FermiSwap",
-      "logo": "https://icons.llamao.fi/icons/protocols/fermiswap",
-      "category": "Dexs",
-      "chains": [
-        "Ethereum"
-      ],
-      "total24h": 28748958,
-      "total7d": 325339109,
-      "total30d": 2067855652,
-      "totalAllTime": 7019471347.3,
-      "change1d": 7.47,
-      "change7d": -60.24,
-      "change1m": -80.57,
-      "slug": "fermiswap",
-      "methodology": {
-        "UserFees": "Swap fees paid by users",
-        "Fees": "Swap fees paid by users",
-        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
-        "ProtocolRevenue": "Percentage of swap fees going to treasury",
-        "HoldersRevenue": "Money going to governance token holders",
-        "SupplySideRevenue": "Liquidity providers revenue",
-        "Volume": "Total value traded against FermiSwap, counted once per swap. FermiSwap is a market maker that fills orders out of its own token inventory instead of shared liquidity pools, so this counts only the trades it fills itself."
-      }
-    },
-    {
-      "name": "GoonFi",
-      "displayName": "GoonFi",
-      "logo": "https://icons.llamao.fi/icons/protocols/goonfi",
-      "category": "Dexs",
-      "chains": [
-        "Solana"
-      ],
-      "total24h": 26533586,
-      "total7d": 228766032,
-      "total30d": 1516406903,
-      "totalAllTime": 44489193475,
-      "change1d": null,
-      "change7d": -54.03,
-      "change1m": -29.48,
-      "slug": "goonfi",
       "methodology": {
         "UserFees": "Swap fees paid by users",
         "Fees": "Swap fees paid by users",
@@ -823,13 +697,13 @@
         "Ethereum",
         "BSC"
       ],
-      "total24h": 26147792,
-      "total7d": 197018133,
-      "total30d": 684836488,
-      "totalAllTime": 5689291399,
-      "change1d": 10.41,
-      "change7d": -35.3,
-      "change1m": 74.32,
+      "total24h": 45631814,
+      "total7d": 204336804,
+      "total30d": 710109232,
+      "totalAllTime": 5734923213,
+      "change1d": 74.51,
+      "change7d": 19.1,
+      "change1m": 124.14,
       "slug": "lista-dex",
       "methodology": {
         "UserFees": "Users pay fees per swap.",
@@ -842,6 +716,185 @@
       }
     },
     {
+      "name": "Dexalot DEX",
+      "displayName": "Dexalot DEX",
+      "logo": "https://icons.llamao.fi/icons/protocols/dexalot-dex",
+      "category": "Dexs",
+      "chains": [
+        "Avalanche",
+        "Dexalot",
+        "Arbitrum",
+        "Base",
+        "BSC"
+      ],
+      "total24h": 39720081,
+      "total7d": 443636996,
+      "total30d": 1747606375,
+      "totalAllTime": 43148076937,
+      "change1d": null,
+      "change7d": -78.72,
+      "change1m": -12.57,
+      "slug": "dexalot-dex",
+      "methodology": {
+        "UserFees": "Swap fees paid by users",
+        "Fees": "Swap fees paid by users",
+        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
+        "ProtocolRevenue": "Percentage of swap fees going to treasury",
+        "HoldersRevenue": "Money going to governance token holders",
+        "SupplySideRevenue": "Liquidity providers revenue"
+      }
+    },
+    {
+      "name": "Jupiterz",
+      "displayName": "Jupiterz",
+      "logo": "https://icons.llamao.fi/icons/protocols/jupiterz",
+      "category": "Dexs",
+      "chains": [
+        "Solana"
+      ],
+      "total24h": 38570138,
+      "total7d": 259776311,
+      "total30d": 1291290809,
+      "totalAllTime": 39555852301,
+      "change1d": null,
+      "change7d": -31.63,
+      "change1m": -42.81,
+      "slug": "jupiterz",
+      "methodology": {
+        "UserFees": "Swap fees paid by users",
+        "Fees": "Swap fees paid by users",
+        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
+        "ProtocolRevenue": "Percentage of swap fees going to treasury",
+        "HoldersRevenue": "Money going to governance token holders",
+        "SupplySideRevenue": "Liquidity providers revenue"
+      }
+    },
+    {
+      "name": "Manifest Trade",
+      "displayName": "Manifest Trade",
+      "logo": "https://icons.llamao.fi/icons/protocols/manifest-trade",
+      "category": "Dexs",
+      "chains": [
+        "Solana"
+      ],
+      "total24h": 37874196,
+      "total7d": 539819955,
+      "total30d": 2489617601,
+      "totalAllTime": 44198926925,
+      "change1d": -28.17,
+      "change7d": -26.3,
+      "change1m": -76.17,
+      "slug": "manifest-trade",
+      "methodology": {
+        "UserFees": "Swap fees paid by users",
+        "Fees": "Swap fees paid by users",
+        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
+        "ProtocolRevenue": "Percentage of swap fees going to treasury",
+        "HoldersRevenue": "Money going to governance token holders",
+        "SupplySideRevenue": "Liquidity providers revenue"
+      }
+    },
+    {
+      "name": "Project X",
+      "displayName": "Project X",
+      "logo": "https://icons.llamao.fi/icons/protocols/project-x",
+      "category": "Dexs",
+      "chains": [
+        "Hyperliquid L1"
+      ],
+      "total24h": 34565563,
+      "total7d": 400272148,
+      "total30d": 1967754277,
+      "totalAllTime": 48204290662,
+      "change1d": -48.88,
+      "change7d": -36.24,
+      "change1m": -84.55,
+      "slug": "project-x",
+      "methodology": {
+        "UserFees": "Swap fees paid by users",
+        "Fees": "Swap fees paid by users",
+        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
+        "ProtocolRevenue": "Percentage of swap fees going to treasury",
+        "HoldersRevenue": "Money going to governance token holders",
+        "SupplySideRevenue": "Liquidity providers revenue"
+      }
+    },
+    {
+      "name": "SolFi V2",
+      "displayName": "SolFi V2",
+      "logo": "https://icons.llamao.fi/icons/protocols/solfi-v2",
+      "category": "Dexs",
+      "chains": [
+        "Solana"
+      ],
+      "total24h": 31155760,
+      "total7d": 223568388,
+      "total30d": 1015974265,
+      "totalAllTime": 48392394860,
+      "change1d": null,
+      "change7d": -53.79,
+      "change1m": -22.41,
+      "slug": "solfi-v2",
+      "methodology": {
+        "UserFees": "Swap fees paid by users",
+        "Fees": "Swap fees paid by users",
+        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
+        "ProtocolRevenue": "Percentage of swap fees going to treasury",
+        "HoldersRevenue": "Money going to governance token holders",
+        "SupplySideRevenue": "Liquidity providers revenue"
+      }
+    },
+    {
+      "name": "SUNSwap V3",
+      "displayName": "SUNSwap V3",
+      "logo": "https://icons.llamao.fi/icons/protocols/sunswap-v3",
+      "category": "Dexs",
+      "chains": [
+        "Tron"
+      ],
+      "total24h": 31087657,
+      "total7d": 204977342,
+      "total30d": 1379371054,
+      "totalAllTime": 67447180845,
+      "change1d": null,
+      "change7d": 6.44,
+      "change1m": -93.15,
+      "slug": "sunswap-v3",
+      "methodology": {
+        "UserFees": "Swap fees paid by users",
+        "Fees": "Swap fees paid by users",
+        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
+        "ProtocolRevenue": "Percentage of swap fees going to treasury",
+        "HoldersRevenue": "Money going to governance token holders",
+        "SupplySideRevenue": "Liquidity providers revenue"
+      }
+    },
+    {
+      "name": "GoonFi",
+      "displayName": "GoonFi",
+      "logo": "https://icons.llamao.fi/icons/protocols/goonfi",
+      "category": "Dexs",
+      "chains": [
+        "Solana"
+      ],
+      "total24h": 28846309,
+      "total7d": 220271273,
+      "total30d": 1460423777,
+      "totalAllTime": 44518039784,
+      "change1d": null,
+      "change7d": -22.75,
+      "change1m": -65.99,
+      "slug": "goonfi",
+      "methodology": {
+        "UserFees": "Swap fees paid by users",
+        "Fees": "Swap fees paid by users",
+        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
+        "ProtocolRevenue": "Percentage of swap fees going to treasury",
+        "HoldersRevenue": "Money going to governance token holders",
+        "SupplySideRevenue": "Liquidity providers revenue"
+      }
+    },
+    {
       "name": "Deriverse",
       "displayName": "Deriverse",
       "logo": "https://icons.llamao.fi/icons/protocols/deriverse",
@@ -849,13 +902,13 @@
       "chains": [
         "Solana"
       ],
-      "total24h": 25571776,
-      "total7d": 219074601,
-      "total30d": 1033016538,
-      "totalAllTime": 4865320842,
-      "change1d": 21.1,
-      "change7d": -54.64,
-      "change1m": -42.85,
+      "total24h": 28711330,
+      "total7d": 223977965,
+      "total30d": 1012278585,
+      "totalAllTime": 4894032172,
+      "change1d": 12.28,
+      "change7d": 20.6,
+      "change1m": -41.94,
       "slug": "deriverse",
       "methodology": {
         "UserFees": "Swap fees paid by users",
@@ -868,31 +921,6 @@
       }
     },
     {
-      "name": "Jupiterz",
-      "displayName": "Jupiterz",
-      "logo": "https://icons.llamao.fi/icons/protocols/jupiterz",
-      "category": "Dexs",
-      "chains": [
-        "Solana"
-      ],
-      "total24h": 25501876,
-      "total7d": 277621662,
-      "total30d": 1320160186,
-      "totalAllTime": 39517282163,
-      "change1d": null,
-      "change7d": -64.32,
-      "change1m": -55.26,
-      "slug": "jupiterz",
-      "methodology": {
-        "UserFees": "Swap fees paid by users",
-        "Fees": "Swap fees paid by users",
-        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
-        "ProtocolRevenue": "Percentage of swap fees going to treasury",
-        "HoldersRevenue": "Money going to governance token holders",
-        "SupplySideRevenue": "Liquidity providers revenue"
-      }
-    },
-    {
       "name": "AlphaQ",
       "displayName": "AlphaQ",
       "logo": "https://icons.llamao.fi/icons/protocols/alphaq",
@@ -900,19 +928,70 @@
       "chains": [
         "Solana"
       ],
-      "total24h": 24635019,
-      "total7d": 293273015,
-      "total30d": 1102790316,
-      "totalAllTime": 30558534740,
+      "total24h": 24373389,
+      "total7d": 254778959,
+      "total30d": 1078446655,
+      "totalAllTime": 30582908129,
       "change1d": null,
-      "change7d": -54.11,
-      "change1m": -32.03,
+      "change7d": -61.23,
+      "change1m": -49.97,
       "slug": "alphaq",
       "methodology": {
         "UserFees": "Swap fees paid by users",
         "Fees": "Flat 0.001% fee per swap on major pairs.",
         "Revenue": "All fees are revenue collected by AlphaQ.",
         "ProtocolRevenue": "All fees are revenue collected by AlphaQ.",
+        "HoldersRevenue": "Money going to governance token holders",
+        "SupplySideRevenue": "Liquidity providers revenue"
+      }
+    },
+    {
+      "name": "SunSwap V4",
+      "displayName": "SunSwap V4",
+      "logo": "https://icons.llamao.fi/icons/protocols/sunswap-v4",
+      "category": "Dexs",
+      "chains": [
+        "Tron"
+      ],
+      "total24h": 23397158,
+      "total7d": 171818933,
+      "total30d": 742066621,
+      "totalAllTime": 3917833559,
+      "change1d": null,
+      "change7d": -36.09,
+      "change1m": -86.28,
+      "slug": "sunswap-v4",
+      "methodology": {
+        "UserFees": "Swap fees paid by users",
+        "Fees": "Swap fees paid by users",
+        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
+        "ProtocolRevenue": "Percentage of swap fees going to treasury",
+        "HoldersRevenue": "Money going to governance token holders",
+        "SupplySideRevenue": "Liquidity providers revenue",
+        "Volume": "Daily swap volume on SunSwap V4 pools, reported by the SUN.io API."
+      }
+    },
+    {
+      "name": "ZeroFi",
+      "displayName": "ZeroFi",
+      "logo": "https://icons.llamao.fi/icons/protocols/zerofi",
+      "category": "Dexs",
+      "chains": [
+        "Solana"
+      ],
+      "total24h": 22615190,
+      "total7d": 203759989,
+      "total30d": 1350428423,
+      "totalAllTime": 69611991363,
+      "change1d": null,
+      "change7d": -60.68,
+      "change1m": -67.4,
+      "slug": "zerofi",
+      "methodology": {
+        "UserFees": "Swap fees paid by users",
+        "Fees": "Swap fees paid by users",
+        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
+        "ProtocolRevenue": "Percentage of swap fees going to treasury",
         "HoldersRevenue": "Money going to governance token holders",
         "SupplySideRevenue": "Liquidity providers revenue"
       }
@@ -932,133 +1011,34 @@
         "Ink",
         "Arc"
       ],
-      "total24h": 23650203,
-      "total7d": 149688063,
-      "total30d": 1004302486,
-      "totalAllTime": 10531984974,
+      "total24h": 22158263,
+      "total7d": 152073253,
+      "total30d": 968128551,
+      "totalAllTime": 10554143237,
       "change1d": null,
-      "change7d": -11.89,
-      "change1m": -56.34,
+      "change7d": 12.06,
+      "change1m": -62.01,
       "slug": "axiom",
       "methodology": {
         "Volume": "Total US-dollar value of the token swaps people make through Axiom, counting each swap once even when it is routed through several pools. A swap counts when its transaction pays a fee to Axiom. Swaps Axiom routes through venues that are not yet indexed are not included, so the figure is a floor."
       }
     },
     {
-      "name": "fomo Wallet",
-      "displayName": "fomo Wallet",
-      "logo": "https://icons.llamao.fi/icons/protocols/fomo-wallet",
-      "category": "Trading App",
+      "name": "HumidiFi",
+      "displayName": "HumidiFi",
+      "logo": "https://icons.llamao.fi/icons/protocols/humidifi",
+      "category": "Dexs",
       "chains": [
         "Solana"
       ],
-      "total24h": 23575843,
-      "total7d": 168023070,
-      "total30d": 1091589782,
-      "totalAllTime": 15732791877,
-      "change1d": 9.02,
-      "change7d": -36.59,
-      "change1m": -35.08,
-      "slug": "fomo-wallet",
-      "methodology": {
-        "Volume": "USD volume of spot trades initiated through FOMO, measured on Solana where user balances are held. Includes native Solana swaps (identified by FOMO fee transfers in FOMO-sponsored transactions) and cross-chain trades executed via Relay (buys as sponsored USDC deposits into the Relay depository; sells as USDC fills from Relay solvers to FOMO user wallets). Each trade is counted once regardless of destination chain."
-      }
-    },
-    {
-      "name": "Montra",
-      "displayName": "Montra",
-      "logo": "https://icons.llamao.fi/icons/protocols/montra",
-      "category": "Launchpad",
-      "chains": [
-        "Elysium"
-      ],
-      "total24h": 22786479,
-      "total7d": 41230662,
-      "total30d": 139340394,
-      "totalAllTime": 139340394,
-      "change1d": 84.49,
-      "change7d": 3903.35,
+      "total24h": 20768146,
+      "total7d": 99845769,
+      "total30d": 256052707,
+      "totalAllTime": 250679040303,
+      "change1d": null,
+      "change7d": 170.67,
       "change1m": null,
-      "slug": "montra",
-      "methodology": {
-        "Volume": "Value of all trades in Montra launch pools, measured in the pool's pair asset (HYPE or KNTQ) before the trading fee. Montra's own fee conversions and MONTRA buybacks are excluded.",
-        "Fees": "Trading fees charged by the Montra launch hook on every launch-pool trade (including the higher anti-snipe fee right after launch), LP fees earned by graduated pools' seed liquidity, and launch fees (none charged so far).",
-        "UserFees": "Trading fees, seed LP fees and launch fees paid by Montra traders and token launchers.",
-        "Revenue": "The protocol's part of every trading fee, plus any launch fees, sent to the Montra protocol fee vault, which pays them to the treasury and to MONTRA buybacks.",
-        "SupplySideRevenue": "The part of every trading fee kept for each coin's creator side, plus the seed LP fees paid to creators.",
-        "ProtocolRevenue": "The share of the protocol fee vault paid to the Montra treasury: all of it until 2026-11-10, 30% since.",
-        "HoldersRevenue": "The share of the protocol fee vault used to buy back and burn MONTRA: 70% since 2026-11-10, none before."
-      }
-    },
-    {
-      "name": "Pharaoh V3",
-      "displayName": "Pharaoh V3",
-      "logo": "https://icons.llamao.fi/icons/protocols/pharaoh-v3",
-      "category": "Dexs",
-      "chains": [
-        "Avalanche"
-      ],
-      "total24h": 21266850,
-      "total7d": 164995786,
-      "total30d": 1034541443,
-      "totalAllTime": 16704054903,
-      "change1d": 10.44,
-      "change7d": -33.4,
-      "change1m": -59.87,
-      "slug": "pharaoh-v3",
-      "methodology": {
-        "UserFees": "Swap fees paid by traders.",
-        "Fees": "Swap fees generated by Pharaoh concentrated liquidity pools.",
-        "Revenue": "Swap fee revenue directed to the protocol treasury and xPHAR voters.",
-        "ProtocolRevenue": "Treasury share of swap fees.",
-        "HoldersRevenue": "Swap fees and vote incentives distributed to xPHAR voters.",
-        "SupplySideRevenue": "Swap fees retained by liquidity providers."
-      }
-    },
-    {
-      "name": "Outcome.xyz Outcome",
-      "displayName": "Outcome.xyz Outcome",
-      "logo": "https://icons.llamao.fi/icons/protocols/outcome.xyz-outcome",
-      "category": "Interface",
-      "chains": [
-        "Hyperliquid L1"
-      ],
-      "total24h": 21226479,
-      "total7d": 96027160,
-      "total30d": 407426680,
-      "totalAllTime": 605396523,
-      "change1d": null,
-      "change7d": 24.09,
-      "change1m": 393.63,
-      "slug": "outcome.xyz-outcome",
-      "methodology": {
-        "Volume": "Volume of Hyperliquid HIP-4 outcome trades placed through the builder code.",
-        "NotionalVolume": "Shares of HIP-4 outcome trades placed through the builder code, each valued at its $1 payout.",
-        "Fees": "Builder-code fees paid by users on Hyperliquid HIP-4 outcome trades placed through the builder code.",
-        "Revenue": "Builder-code fees on Hyperliquid HIP-4 outcome trades, all kept by the builder.",
-        "ProtocolRevenue": "Builder-code fees on Hyperliquid HIP-4 outcome trades, all sent to the builder's protocol."
-      }
-    },
-    {
-      "name": "Dexalot DEX",
-      "displayName": "Dexalot DEX",
-      "logo": "https://icons.llamao.fi/icons/protocols/dexalot-dex",
-      "category": "Dexs",
-      "chains": [
-        "Avalanche",
-        "Dexalot",
-        "Arbitrum",
-        "Base",
-        "BSC"
-      ],
-      "total24h": 20724557,
-      "total7d": 590613544,
-      "total30d": 1753317327,
-      "totalAllTime": 43108356856,
-      "change1d": null,
-      "change7d": -52.1,
-      "change1m": -46.15,
-      "slug": "dexalot-dex",
+      "slug": "humidifi",
       "methodology": {
         "UserFees": "Swap fees paid by users",
         "Fees": "Swap fees paid by users",
@@ -1066,32 +1046,6 @@
         "ProtocolRevenue": "Percentage of swap fees going to treasury",
         "HoldersRevenue": "Money going to governance token holders",
         "SupplySideRevenue": "Liquidity providers revenue"
-      }
-    },
-    {
-      "name": "SunSwap V4",
-      "displayName": "SunSwap V4",
-      "logo": "https://icons.llamao.fi/icons/protocols/sunswap-v4",
-      "category": "Dexs",
-      "chains": [
-        "Tron"
-      ],
-      "total24h": 20025495,
-      "total7d": 185032603,
-      "total30d": 889148633,
-      "totalAllTime": 3894436401,
-      "change1d": null,
-      "change7d": -54.14,
-      "change1m": 16.35,
-      "slug": "sunswap-v4",
-      "methodology": {
-        "UserFees": "Swap fees paid by users",
-        "Fees": "Swap fees paid by users",
-        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
-        "ProtocolRevenue": "Percentage of swap fees going to treasury",
-        "HoldersRevenue": "Money going to governance token holders",
-        "SupplySideRevenue": "Liquidity providers revenue",
-        "Volume": "Daily swap volume on SunSwap V4 pools, reported by the SUN.io API."
       }
     },
     {
@@ -1106,13 +1060,13 @@
         "Robinhood Chain",
         "Elysium"
       ],
-      "total24h": 19560551,
-      "total7d": 133668297,
-      "total30d": 799881584,
-      "totalAllTime": 10554338029,
-      "change1d": 32.55,
-      "change7d": -26.53,
-      "change1m": -53.39,
+      "total24h": 20649610,
+      "total7d": 129134430,
+      "total30d": 767121391,
+      "totalAllTime": 10574987639,
+      "change1d": 5.57,
+      "change7d": -18,
+      "change1m": -61.34,
       "slug": "ramses-cl-v2",
       "methodology": {
         "UserFees": "Swap fees paid by traders on swaps the Ramses subgraph priced in USD; unpriced swaps and bribes are not included.",
@@ -1122,41 +1076,6 @@
         "HoldersRevenue": "Swap fees allocated to xRAM voters, the treasury share that accrued while it was routed to the Sarcophagus or Buyback Module (Robinhood Chain from 2026-08-16 20:26:47 UTC, Elysium from launch), and external bribes. Swap fees count only swaps the Ramses subgraph priced in USD. This is an allocation at fee accrual, not a measurement of executed buybacks or burials.",
         "SupplySideRevenue": "Swap fees left to liquidity providers after the voter and treasury shares, counting only swaps the Ramses subgraph priced in USD.",
         "Volume": "USD value of swaps in Ramses pools, read from the Ramses subgraph; swaps the subgraph could not price in USD are excluded."
-      }
-    },
-    {
-      "name": "PancakeSwap AMM",
-      "displayName": "PancakeSwap AMM",
-      "logo": "https://icons.llamao.fi/icons/protocols/pancakeswap-amm",
-      "category": "Dexs",
-      "chains": [
-        "BSC",
-        "Ethereum",
-        "Polygon zkEVM",
-        "ZKsync Era",
-        "Arbitrum",
-        "Linea",
-        "Base",
-        "opBNB",
-        "Aptos",
-        "Monad",
-        "Robinhood Chain"
-      ],
-      "total24h": 18744351,
-      "total7d": 275504575,
-      "total30d": 1162575240,
-      "totalAllTime": 523251766346,
-      "change1d": null,
-      "change7d": -23.17,
-      "change1m": -23.21,
-      "slug": "pancakeswap-amm",
-      "methodology": {
-        "UserFees": "User pays 0.25% fees on each swap.",
-        "Fees": "All fees comes from the user.",
-        "Revenue": "All revenue generated comes from user fees.",
-        "ProtocolRevenue": "Treasury receives 0.0225% of each swap since 16 June 2022, 0.03% before.",
-        "HoldersRevenue": "0.0575% of each swap is used to buy back and burn CAKE since 16 June 2022, 0.05% before.",
-        "SupplySideRevenue": "LPs receive 0.17% of the fees."
       }
     },
     {
@@ -1178,113 +1097,161 @@
         "Arc",
         "Elysium"
       ],
-      "total24h": 18137624,
-      "total7d": 89700524,
-      "total30d": 553376032,
-      "totalAllTime": 33394665754.08,
+      "total24h": 20424566,
+      "total7d": 100414644,
+      "total30d": 534811528,
+      "totalAllTime": 33415090320.08,
       "change1d": null,
-      "change7d": 34.44,
-      "change1m": -55.73,
+      "change7d": 110.34,
+      "change1m": -47.61,
       "slug": "gmgn",
       "methodology": {
         "Volume": "US-dollar value of the token swaps people make through GMGN, taken from Dune's decoded dex trades and restricted to the transactions that pay a GMGN fee collector, counting each swap once even when it is routed through several pools. Swaps routed through venues Dune has not decoded are not included, so the figure is a floor. Elysium, which Dune does not index, counts the HYPE or USDC side of each swap logged by GMGN's router there."
       }
     },
     {
-      "name": "SolFi V2",
-      "displayName": "SolFi V2",
-      "logo": "https://icons.llamao.fi/icons/protocols/solfi-v2",
+      "name": "Outcome.xyz Outcome",
+      "displayName": "Outcome.xyz Outcome",
+      "logo": "https://icons.llamao.fi/icons/protocols/outcome.xyz-outcome",
+      "category": "Interface",
+      "chains": [
+        "Hyperliquid L1"
+      ],
+      "total24h": 19395182,
+      "total7d": 100323537,
+      "total30d": 419606331,
+      "totalAllTime": 624791705,
+      "change1d": null,
+      "change7d": 28.46,
+      "change1m": 168.8,
+      "slug": "outcome.xyz-outcome",
+      "methodology": {
+        "Volume": "Volume of Hyperliquid HIP-4 outcome trades placed through the builder code.",
+        "NotionalVolume": "Shares of HIP-4 outcome trades placed through the builder code, each valued at its $1 payout.",
+        "Fees": "Builder-code fees paid by users on Hyperliquid HIP-4 outcome trades placed through the builder code.",
+        "Revenue": "Builder-code fees on Hyperliquid HIP-4 outcome trades, all kept by the builder.",
+        "ProtocolRevenue": "Builder-code fees on Hyperliquid HIP-4 outcome trades, all sent to the builder's protocol."
+      }
+    },
+    {
+      "name": "Predict Fun",
+      "displayName": "Predict Fun",
+      "logo": "https://icons.llamao.fi/icons/protocols/predict-fun",
+      "category": "Prediction Market",
+      "chains": [
+        "Blast",
+        "BSC"
+      ],
+      "total24h": 18938858,
+      "total7d": 108732067,
+      "total30d": 375904944,
+      "totalAllTime": 4029355418,
+      "change1d": 23.22,
+      "change7d": 23.05,
+      "change1m": 24.08,
+      "slug": "predict-fun",
+      "methodology": {
+        "Volume": "Trading volume from OrderFilled events on the CTF exchanges. Only the collateral side of each fill is counted and amounts are halved to correct for the maker + taker double counting, matching the Polymarket methodology.",
+        "NotionalVolume": "Notional volume (1 collateral unit = 1 outcome token) traded through OrderFilled events on the CTF exchanges."
+      }
+    },
+    {
+      "name": "FermiSwap",
+      "displayName": "FermiSwap",
+      "logo": "https://icons.llamao.fi/icons/protocols/fermiswap",
       "category": "Dexs",
       "chains": [
-        "Solana"
+        "Ethereum"
       ],
-      "total24h": 17301763,
-      "total7d": 259839321,
-      "total30d": 1024970851,
-      "totalAllTime": 48361239100,
-      "change1d": null,
-      "change7d": -68.71,
-      "change1m": -57.29,
-      "slug": "solfi-v2",
+      "total24h": 18771920,
+      "total7d": 273960350,
+      "total30d": 1965283716,
+      "totalAllTime": 7038243267.3,
+      "change1d": -34.7,
+      "change7d": -73.24,
+      "change1m": -84.53,
+      "slug": "fermiswap",
       "methodology": {
         "UserFees": "Swap fees paid by users",
         "Fees": "Swap fees paid by users",
         "Revenue": "Percentage of swap fees going to treasury and/or token holders",
         "ProtocolRevenue": "Percentage of swap fees going to treasury",
         "HoldersRevenue": "Money going to governance token holders",
-        "SupplySideRevenue": "Liquidity providers revenue"
+        "SupplySideRevenue": "Liquidity providers revenue",
+        "Volume": "Total value traded against FermiSwap, counted once per swap. FermiSwap is a market maker that fills orders out of its own token inventory instead of shared liquidity pools, so this counts only the trades it fills itself."
       }
     },
     {
-      "name": "HumidiFi",
-      "displayName": "HumidiFi",
-      "logo": "https://icons.llamao.fi/icons/protocols/humidifi",
-      "category": "Dexs",
+      "name": "fomo Wallet",
+      "displayName": "fomo Wallet",
+      "logo": "https://icons.llamao.fi/icons/protocols/fomo-wallet",
+      "category": "Trading App",
       "chains": [
         "Solana"
       ],
-      "total24h": 17135909,
-      "total7d": 86750425,
-      "total30d": 235284561,
-      "totalAllTime": 208678290680,
-      "change1d": null,
-      "change7d": -18.2,
-      "change1m": null,
-      "slug": "humidifi",
+      "total24h": 18555983,
+      "total7d": 160623631,
+      "total30d": 1053386955,
+      "totalAllTime": 15751347860,
+      "change1d": -21.29,
+      "change7d": -28.51,
+      "change1m": -67.31,
+      "slug": "fomo-wallet",
       "methodology": {
-        "UserFees": "Swap fees paid by users",
-        "Fees": "Swap fees paid by users",
-        "Revenue": "Percentage of swap fees going to treasury and/or token holders",
-        "ProtocolRevenue": "Percentage of swap fees going to treasury",
-        "HoldersRevenue": "Money going to governance token holders",
-        "SupplySideRevenue": "Liquidity providers revenue"
+        "Volume": "USD volume of spot trades initiated through FOMO, measured on Solana where user balances are held. Includes native Solana swaps (identified by FOMO fee transfers in FOMO-sponsored transactions) and cross-chain trades executed via Relay (buys as sponsored USDC deposits into the Relay depository; sells as USDC fills from Relay solvers to FOMO user wallets). Each trade is counted once regardless of destination chain."
       }
     },
     {
-      "name": "Flap sh",
-      "displayName": "Flap sh",
-      "logo": "https://icons.llamao.fi/icons/protocols/flap-sh",
-      "category": "Launchpad",
+      "name": "PancakeSwap AMM",
+      "displayName": "PancakeSwap AMM",
+      "logo": "https://icons.llamao.fi/icons/protocols/pancakeswap-amm",
+      "category": "Dexs",
       "chains": [
         "BSC",
-        "X Layer",
+        "Ethereum",
+        "Polygon zkEVM",
+        "ZKsync Era",
+        "Arbitrum",
+        "Linea",
+        "Base",
+        "opBNB",
+        "Aptos",
         "Monad",
-        "Robinhood Chain",
-        "Base"
+        "Robinhood Chain"
       ],
-      "total24h": 16715944,
-      "total7d": 68880087,
-      "total30d": 225621868,
-      "totalAllTime": 3168202313.44,
-      "change1d": 27.14,
-      "change7d": 308.17,
-      "change1m": 111.15,
-      "slug": "flap-sh",
+      "total24h": 18082455,
+      "total7d": 264637513,
+      "total30d": 1144426882,
+      "totalAllTime": 523269848801,
+      "change1d": null,
+      "change7d": -37.54,
+      "change1m": -50.09,
+      "slug": "pancakeswap-amm",
       "methodology": {
-        "Volume": "Buy and sell volume on Flap bonding curves before tokens move to a DEX.",
-        "Fees": "Protocol revenue (quote tokens received by the Flap fee Safe, including wrapped-native transfers such as WBNB) plus token-tax amounts routed to marketing/vault recipients and token-holder dividends.",
-        "UserFees": "Same as Fees — all fees paid by traders and token-tax participants.",
-        "Revenue": "All quote tokens received by the Flap fee Safe, from any sender. Includes native SafeReceived and configured ERC20 quote transfers, plus wrapped-native (e.g. WBNB) transfers from TaxProcessor fee settlement.",
-        "ProtocolRevenue": "Same as Revenue — all quote inflows to the Flap fee Safe.",
-        "SupplySideRevenue": "Token tax routed outside the protocol Safe: V1 TaxSplitter beneficiary payouts, plus V2/V3 TaxProcessor market and dividend buckets."
+        "UserFees": "User pays 0.25% fees on each swap.",
+        "Fees": "All fees comes from the user.",
+        "Revenue": "All revenue generated comes from user fees.",
+        "ProtocolRevenue": "Treasury receives 0.0225% of each swap since 16 June 2022, 0.03% before.",
+        "HoldersRevenue": "0.0575% of each swap is used to buy back and burn CAKE since 16 June 2022, 0.05% before.",
+        "SupplySideRevenue": "LPs receive 0.17% of the fees."
       }
     },
     {
-      "name": "ZeroFi",
-      "displayName": "ZeroFi",
-      "logo": "https://icons.llamao.fi/icons/protocols/zerofi",
+      "name": "edgeX Spot",
+      "displayName": "edgeX Spot",
+      "logo": "https://icons.llamao.fi/icons/protocols/edgex-spot",
       "category": "Dexs",
       "chains": [
-        "Solana"
+        "edgeX L1"
       ],
-      "total24h": 16082877,
-      "total7d": 238667737,
-      "total30d": 1397181510,
-      "totalAllTime": 69589376173,
+      "total24h": 17373811,
+      "total7d": 90503159,
+      "total30d": 598271066,
+      "totalAllTime": 17393546365,
       "change1d": null,
-      "change7d": -78.05,
-      "change1m": -48.96,
-      "slug": "zerofi",
+      "change7d": -22.47,
+      "change1m": -61.92,
+      "slug": "edgex-spot",
       "methodology": {
         "UserFees": "Swap fees paid by users",
         "Fees": "Swap fees paid by users",
@@ -1292,6 +1259,32 @@
         "ProtocolRevenue": "Percentage of swap fees going to treasury",
         "HoldersRevenue": "Money going to governance token holders",
         "SupplySideRevenue": "Liquidity providers revenue"
+      }
+    },
+    {
+      "name": "Montra",
+      "displayName": "Montra",
+      "logo": "https://icons.llamao.fi/icons/protocols/montra",
+      "category": "Launchpad",
+      "chains": [
+        "Elysium"
+      ],
+      "total24h": 17082848,
+      "total7d": 57645214,
+      "total30d": 156423242,
+      "totalAllTime": 156423242,
+      "change1d": -25.03,
+      "change7d": 2456.18,
+      "change1m": null,
+      "slug": "montra",
+      "methodology": {
+        "Volume": "Value of all trades in Montra launch pools, measured in the pool's pair asset (HYPE or KNTQ) before the trading fee. Montra's own fee conversions and MONTRA buybacks are excluded.",
+        "Fees": "Trading fees charged by the Montra launch hook on every launch-pool trade (including the higher anti-snipe fee right after launch), LP fees earned by graduated pools' seed liquidity, and launch fees (none charged so far).",
+        "UserFees": "Trading fees, seed LP fees and launch fees paid by Montra traders and token launchers.",
+        "Revenue": "The protocol's part of every trading fee, plus any launch fees, sent to the Montra protocol fee vault, which pays them to the treasury and to MONTRA buybacks.",
+        "SupplySideRevenue": "The part of every trading fee kept for each coin's creator side, plus the seed LP fees paid to creators.",
+        "ProtocolRevenue": "The share of the protocol fee vault paid to the Montra treasury: all of it until 2026-11-10, 30% since.",
+        "HoldersRevenue": "The share of the protocol fee vault used to buy back and burn MONTRA: 70% since 2026-11-10, none before."
       }
     },
     {
@@ -1309,110 +1302,108 @@
         "BSC",
         "Tron"
       ],
-      "total24h": 15795170,
-      "total7d": 98551800,
-      "total30d": 453807446,
-      "totalAllTime": 2844987810,
-      "change1d": 5.33,
-      "change7d": 11.4,
-      "change1m": 5.02,
+      "total24h": 16430219,
+      "total7d": 102531663,
+      "total30d": 455576608,
+      "totalAllTime": 2861418029,
+      "change1d": 4.02,
+      "change7d": 31.97,
+      "change1m": 12.07,
       "slug": "redotpay-card",
       "methodology": {}
     },
     {
-      "name": "Temple",
-      "displayName": "Temple",
-      "logo": "https://icons.llamao.fi/icons/protocols/temple",
+      "name": "Pharaoh V3",
+      "displayName": "Pharaoh V3",
+      "logo": "https://icons.llamao.fi/icons/protocols/pharaoh-v3",
       "category": "Dexs",
       "chains": [
-        "Canton"
+        "Avalanche"
       ],
-      "total24h": 15508398,
-      "total7d": 113927207,
-      "total30d": 520576411,
-      "totalAllTime": 2258130194.92,
-      "change1d": 10.66,
-      "change7d": -10.18,
-      "change1m": -27.03,
-      "slug": "temple",
+      "total24h": 16408914,
+      "total7d": 157583848,
+      "total30d": 993516313,
+      "totalAllTime": 16720463817,
+      "change1d": -22.84,
+      "change7d": -31.12,
+      "change1m": -71.43,
+      "slug": "pharaoh-v3",
       "methodology": {
-        "UserFees": "Swap fees paid by users",
-        "Fees": "Trading fees charged by the Temple orderbook: 0.5 bps maker + 1 bp taker before 2026-09-21; 1.25 bps maker + 2.5 bps taker from 2026-09-21. Rates are applied to settled volume.",
-        "Revenue": "All trading fees are retained by the protocol.",
-        "ProtocolRevenue": "All trading fees are retained by the protocol.",
-        "HoldersRevenue": "Money going to governance token holders",
-        "SupplySideRevenue": "Zero. No trading-fee share is paid to liquidity providers or market makers.",
-        "Volume": "Settled spot orderbook volume across Temple markets quoted in the USD-pegged USDA and USDCx assets. Temple aggregates current and legacy markets for the requested half-open time window."
+        "UserFees": "Swap fees paid by traders.",
+        "Fees": "Swap fees generated by Pharaoh concentrated liquidity pools.",
+        "Revenue": "Swap fee revenue directed to the protocol treasury and xPHAR voters.",
+        "ProtocolRevenue": "Treasury share of swap fees.",
+        "HoldersRevenue": "Swap fees and vote incentives distributed to xPHAR voters.",
+        "SupplySideRevenue": "Swap fees retained by liquidity providers."
       }
     },
     {
-      "name": "Predict Fun",
-      "displayName": "Predict Fun",
-      "logo": "https://icons.llamao.fi/icons/protocols/predict-fun",
-      "category": "Prediction Market",
-      "chains": [
-        "Blast",
-        "BSC"
-      ],
-      "total24h": 15369460,
-      "total7d": 105183979,
-      "total30d": 372229382,
-      "totalAllTime": 4010416560,
-      "change1d": -3.91,
-      "change7d": 17.49,
-      "change1m": -1.52,
-      "slug": "predict-fun",
-      "methodology": {
-        "Volume": "Trading volume from OrderFilled events on the CTF exchanges. Only the collateral side of each fill is counted and amounts are halved to correct for the maker + taker double counting, matching the Polymarket methodology.",
-        "NotionalVolume": "Notional volume (1 collateral unit = 1 outcome token) traded through OrderFilled events on the CTF exchanges."
-      }
-    },
-    {
-      "name": "RocketSwap Anubis V2",
-      "displayName": "RocketSwap Anubis V2",
-      "logo": "https://icons.llamao.fi/icons/protocols/rocketswap-anubis-v2",
+      "name": "DeepBook V3",
+      "displayName": "DeepBook V3",
+      "logo": "https://icons.llamao.fi/icons/protocols/deepbook-v3",
       "category": "Dexs",
       "chains": [
-        "Anubis"
+        "Sui"
       ],
-      "total24h": 14397953,
-      "total7d": 104500411,
-      "total30d": 544176411,
-      "totalAllTime": 4621539084,
-      "change1d": 10.31,
-      "change7d": 0.62,
-      "change1m": -32.34,
-      "slug": "rocketswap-anubis-v2",
+      "total24h": 15795142,
+      "total7d": 58201803,
+      "total30d": 193119672,
+      "totalAllTime": 16242653961,
+      "change1d": 21.99,
+      "change7d": 113.54,
+      "change1m": 93.25,
+      "slug": "deepbook-v3",
       "methodology": {
         "UserFees": "Swap fees paid by users",
         "Fees": "Swap fees paid by users",
         "Revenue": "Percentage of swap fees going to treasury and/or token holders",
         "ProtocolRevenue": "Percentage of swap fees going to treasury",
         "HoldersRevenue": "Money going to governance token holders",
-        "SupplySideRevenue": "Liquidity providers revenue"
+        "SupplySideRevenue": "Liquidity providers revenue",
+        "Volume": "Value of every trade matched on DeepBook's order books, measured in the pool's quote coin. Each trade is counted once, from the taker's side. Trades in pools that DeepBook's own indexer does not list are not included."
+      }
+    },
+    {
+      "name": "pump.fun Mobile App",
+      "displayName": "pump.fun Mobile App",
+      "logo": "https://icons.llamao.fi/icons/protocols/pump.fun-mobile-app",
+      "category": "Interface",
+      "chains": [
+        "Solana"
+      ],
+      "total24h": 15457722,
+      "total7d": 71706247,
+      "total30d": 352005841,
+      "totalAllTime": 2626735743,
+      "change1d": null,
+      "change7d": 67.32,
+      "change1m": -6.2,
+      "slug": "pump.fun-mobile-app",
+      "methodology": {
+        "Volume": "Trading volume on pump.fun bonding curves and PumpSwap from trades placed through the official pump.fun mobile app (transactions invoking the app program). Already counted in the parent pump.fun and PumpSwap listings."
       }
     }
   ],
   "summary": {
-    "top1_name": "Aero Slipstream",
-    "top1_24h": 794571032,
+    "top1_name": "Kalshi",
+    "top1_24h": 714797970,
     "top3": [
       {
-        "name": "Aero Slipstream",
-        "volume": 794571032,
-        "change": 1.17
-      },
-      {
         "name": "Kalshi",
-        "volume": 716497155,
-        "change": null
+        "volume": 714797970,
+        "change": -5.66
       },
       {
-        "name": "Uniswap V3",
-        "volume": 651885230,
-        "change": 17.15
+        "name": "Aero Slipstream",
+        "volume": 615254363,
+        "change": -22.57
+      },
+      {
+        "name": "Uniswap V4",
+        "volume": 613218323,
+        "change": -4.93
       }
     ],
-    "total_24h_all": 6237337206.18
+    "total_24h_all": 5827450559.25
   }
 }
